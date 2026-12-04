@@ -1,0 +1,223 @@
+
+/* ================= PAGE HEADING ================= */
+
+.institute-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.institute-heading h2 {
+  margin: 0 0 8px;
+  color: #111827;
+}
+
+.institute-heading p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* ================= SETTINGS CARD ================= */
+
+.institute-card {
+  margin-bottom: 22px;
+  padding: 24px;
+}
+
+.institute-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.institute-card-heading h3 {
+  margin: 0 0 7px;
+  color: #111827;
+  font-size: 18px;
+}
+
+.institute-card-heading p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.institute-card-icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #dbeafe;
+  font-size: 21px;
+}
+
+/* ================= FORM GRID ================= */
+
+.institute-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.institute-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.institute-form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.institute-form-group label {
+  color: #374151;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.institute-form-group input,
+.institute-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  outline: none;
+  background: #ffffff;
+  color: #111827;
+  font-family: inherit;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.institute-form-group input:focus,
+.institute-form-group textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.institute-form-group input::placeholder,
+.institute-form-group textarea::placeholder {
+  color: #9ca3af;
+}
+
+.institute-form-group textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.institute-form-group small {
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* ================= SAVE BUTTON ================= */
+
+.institute-save-area {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+  margin-bottom: 25px;
+}
+
+.institute-save-button {
+  border: none;
+  border-radius: 7px;
+  padding: 12px 24px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.institute-save-button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.institute-save-button:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ================= ALERT MESSAGES ================= */
+
+.institute-alert {
+  padding: 13px 16px;
+  margin-bottom: 18px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.institute-error {
+  border: 1px solid #fecaca;
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.institute-success {
+  border: 1px solid #bbf7d0;
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* ================= LOADING MESSAGE ================= */
+
+.institute-message {
+  padding: 25px;
+  text-align: center;
+  color: #6b7280;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 768px) {
+  .institute-form-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .institute-card {
+    padding: 20px;
+  }
+
+  .institute-form-group.full-width {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 650px) {
+  .institute-heading {
+    align-items: flex-start;
+  }
+
+  .institute-card {
+    padding: 17px;
+  }
+
+  .institute-card-heading {
+    margin-bottom: 20px;
+  }
+
+  .institute-save-area {
+    display: block;
+  }
+
+  .institute-save-button {
+    width: 100%;
+  }
+}

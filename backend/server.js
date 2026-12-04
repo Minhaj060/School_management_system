@@ -33,6 +33,7 @@ const noticeRoutes = require("./routes/noticeRoutes");
 const holidayRoutes = require("./routes/holidayRoutes");
 const routineRoutes = require("./routes/routineRoutes");
 const admissionRoutes = require("./routes/admissionRoutes");
+const instituteSettingsRoutes = require("./routes/instituteSettingsRoutes");
 
 // General Accounts routes
 const generalAccountRoutes = require("./routes/generalAccountRoutes");
@@ -106,6 +107,7 @@ app.use("/api/notices", noticeRoutes);
 app.use("/api/holidays", holidayRoutes);
 app.use("/api/routines", routineRoutes);
 app.use("/api/admissions", admissionRoutes);
+app.use("/api/institute-settings", instituteSettingsRoutes);
 
 // General Accounts
 app.use("/api/general-accounts", generalAccountRoutes);
