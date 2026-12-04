@@ -1,0 +1,271 @@
+
+/* General Accounts Module */
+
+.general-accounts-container {
+    padding: 24px;
+    min-height: 100vh;
+    color: #1e293b;
+    background: #f8fafc;
+}
+
+.general-accounts-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.general-accounts-header h2 {
+    margin: 0 0 8px;
+    color: #172554;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.general-accounts-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Summary Cards */
+
+.general-accounts-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.account-summary-card {
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.account-summary-card h4 {
+    margin: 0 0 12px;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.account-summary-card h2 {
+    margin: 0;
+    color: #172554;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* General Ledger Section */
+
+.general-accounts-table-section {
+    padding: 22px;
+    margin-bottom: 22px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.table-header h3 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 18px;
+    font-weight: 650;
+}
+
+/* Date Range Filter */
+
+.ledger-filter {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 16px;
+    margin-bottom: 20px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.ledger-filter div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.ledger-filter label {
+    display: block;
+    margin-bottom: 0;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ledger-filter input {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #fff;
+    color: #1e293b;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.ledger-filter input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.ledger-filter button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.ledger-filter button:hover {
+    background: #1d4ed8;
+}
+
+.ledger-filter button:last-child {
+    background: #64748b;
+}
+
+.ledger-filter button:last-child:hover {
+    background: #475569;
+}
+
+/* Ledger Table */
+
+.table-responsive {
+    overflow-x: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.general-accounts-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.general-accounts-table th {
+    padding: 14px 12px;
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.general-accounts-table td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.general-accounts-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.ledger-income {
+    padding: 5px 10px;
+    border-radius: 6px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ledger-expense {
+    padding: 5px 10px;
+    border-radius: 6px;
+    background: #fee2e2;
+    color: #dc2626;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.no-data {
+    padding: 30px !important;
+    color: #64748b !important;
+    text-align: center;
+}
+
+/* Loading & Error */
+
+.general-accounts-loading {
+    padding: 40px;
+    color: #64748b;
+    text-align: center;
+    font-size: 15px;
+}
+
+.general-accounts-error {
+    padding: 13px 16px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    background: #fee2e2;
+    color: #b91c1c;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .general-accounts-container {
+        padding: 14px;
+    }
+
+    .general-accounts-header h2 {
+        font-size: 21px;
+    }
+
+    .general-accounts-summary {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .general-accounts-table-section {
+        padding: 16px;
+    }
+
+    .ledger-filter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .ledger-filter input,
+    .ledger-filter button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .general-accounts-table {
+        min-width: 650px;
+    }
+}

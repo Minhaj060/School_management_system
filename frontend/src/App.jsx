@@ -1,3 +1,4 @@
+
 import { useState, useEffect } from 'react'
 import './App.css'
 
@@ -26,6 +27,7 @@ import Notices from './pages/Notices'
 import Holidays from './pages/Holidays'
 import Routine from './pages/Routine'
 import Admission from './pages/Admission'
+import GeneralAccounts from './pages/GeneralAccounts'
 
 // ================= MENU CONFIGURATION =================
 
@@ -64,6 +66,7 @@ const roleMenuGroups = {
         { name: 'User Management', icon: '♙' },
         { name: 'Fees & Accounts', icon: '৳' },
         { name: 'Leave Management', icon: '📝' },
+        { name: 'General Accounts', icon: '💰' },
         { name: 'Online Admission', icon: '📝' },
         { name: 'Change Password', icon: '🔐' },
         { name: 'Settings', icon: '⚙' },
@@ -129,7 +132,8 @@ const roleMenuGroups = {
         { name: 'Dashboard', icon: '▦' },
         { name: 'Fees & Accounts', icon: '৳' },
         { name: 'Notices', icon: '📢' },
-        { name: 'Holidays', icon: '📅' }
+        { name: 'Holidays', icon: '📅' },
+        { name: 'General Accounts', icon: '💰' }
       ]
     },
     {
@@ -1008,6 +1012,10 @@ function App() {
         ) : activeMenu === 'Leave Management' ? (
 
           <Leave user={user} />
+
+        ) : activeMenu === 'General Accounts' ? (
+
+          <GeneralAccounts />
 
         ) : activeMenu === 'Online Admission' ? (
 
