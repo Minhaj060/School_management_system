@@ -27,7 +27,10 @@ import Notices from './pages/Notices'
 import Holidays from './pages/Holidays'
 import Routine from './pages/Routine'
 import Admission from './pages/Admission'
-import GeneralAccounts from './pages/GeneralAccounts'
+
+import InstituteSettings from './pages/InstituteSettings'
+import Accessories from './pages/Accessories'
+
 
 // ================= MENU CONFIGURATION =================
 
@@ -43,7 +46,8 @@ const roleMenuGroups = {
         { name: 'Teacher Assignment', icon: '📚' },
         { name: 'Classes', icon: '▤' },
         { name: 'Sections', icon: '▣' },
-        { name: 'Subjects', icon: '▧' }
+        { name: 'Subjects', icon: '▧' },
+        { name: 'Accessories', icon: '📇' }
       ]
     },
     {
@@ -1024,6 +1028,10 @@ function App() {
         ) : activeMenu === 'User Management' ? (
 
           <Users />
+
+        ) : activeMenu === "Accessories" ? (
+
+          <Accessories user={user} />  
 
         ) : activeMenu === 'Change Password' ? (
 

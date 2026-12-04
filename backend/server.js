@@ -24,7 +24,7 @@ const examScheduleRoutes = require("./routes/examScheduleRoutes");
 const resultRoutes = require("./routes/resultRoutes");
 const attendanceRoutes = require("./routes/attendanceRoutes");
 const teacherAssignmentRoutes = require("./routes/teacherAssignmentRoutes");
-
+const accessoriesRoutes = require("./routes/accessoriesRoutes");
 // Leave Management routes
 const leaveRoutes = require("./routes/leaveRoutes");
 
@@ -96,6 +96,7 @@ app.use("/api/teacher-assignments", teacherAssignmentRoutes);
 app.use("/api/accounts", accountsRoutes);
 app.use("/api/users", userRoutes);
 app.use("/api/auth", authRoutes);
+app.use("/api/accessories", accessoriesRoutes);
 
 // Leave Management
 app.use("/api/leaves", leaveRoutes);
