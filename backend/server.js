@@ -34,6 +34,9 @@ const holidayRoutes = require("./routes/holidayRoutes");
 const routineRoutes = require("./routes/routineRoutes");
 const admissionRoutes = require("./routes/admissionRoutes");
 
+// General Accounts routes
+const generalAccountRoutes = require("./routes/generalAccountRoutes");
+
 const app = express();
 
 app.use(cors());
@@ -103,6 +106,9 @@ app.use("/api/notices", noticeRoutes);
 app.use("/api/holidays", holidayRoutes);
 app.use("/api/routines", routineRoutes);
 app.use("/api/admissions", admissionRoutes);
+
+// General Accounts
+app.use("/api/general-accounts", generalAccountRoutes);
 
 const PORT = process.env.PORT || 5000;
 
