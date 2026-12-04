@@ -10,6 +10,7 @@ const permissions = {
         "subjects:read",
         "notices:read",
         "holidays:read",
+        "accessories:generate",
 
         // Attendance permissions
         "attendance:read",
