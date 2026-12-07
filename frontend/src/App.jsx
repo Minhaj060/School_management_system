@@ -27,7 +27,6 @@ import Notices from './pages/Notices'
 import Holidays from './pages/Holidays'
 import Routine from './pages/Routine'
 import Admission from './pages/Admission'
-import InstituteSettings from './pages/InstituteSettings'
 
 import InstituteSettings from './pages/InstituteSettings'
 import Accessories from './pages/Accessories'

@@ -1,2 +1,15 @@
 node_modules/
 .env
+
+# Python virtual environment and cache
+ai-service/venv/
+ai-service/__pycache__/
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+*.env
+
+# Node dependencies
+node_modules/
